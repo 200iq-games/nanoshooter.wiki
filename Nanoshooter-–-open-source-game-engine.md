@@ -1,4 +1,4 @@
-# Open source game and framework, built on top of [BabylonJS](http://www.babylonjs.com/)
+## Open source game and framework, built on top of [BabylonJS](http://www.babylonjs.com/)
 
 The Nanoshooter project is:
   - A framework for creating online multiplayer action games in BabylonJS.
