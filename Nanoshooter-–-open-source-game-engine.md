@@ -1,7 +1,7 @@
 ## Open source game and framework <br/>&nbsp;&nbsp;&nbsp; Built on top of [BabylonJS](http://www.babylonjs.com/)
 
 The goals of the Nanoshooter project are to:
-  - Create a framework for building online multiplayer action games in [BabylonJS](https://github.com/BabylonJS/Babylon.js).
+  - Create a **framework for building online multiplayer action games** in [BabylonJS](https://github.com/BabylonJS/Babylon.js).
   - Make a neat tank game.
 
 The entire Nanoshooter project (the framework, the game, the artwork, etc) is open source (MIT Licensed). This means:
